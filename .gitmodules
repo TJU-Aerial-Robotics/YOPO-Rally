@@ -1,0 +1,8 @@
+[submodule "src/ros_pkgs/ROS-TCP-Endpoint"]
+	path = src/ros_pkgs/ROS-TCP-Endpoint
+	url = git@github.com:Unity-Technologies/ROS-TCP-Endpoint.git
+	branch = main-ros2
+[submodule "src/ros_pkgs/diablo_ros2"]
+	path = src/ros_pkgs/diablo_ros2
+	url = git@github.com:DDTRobot/diablo_ros2.git
+	branch = main
